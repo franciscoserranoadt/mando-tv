@@ -112,22 +112,6 @@ public class MainActivity extends Activity {
         checkUpdate(false);
     }
 
-    // ---------------- Herramientas ----------------
-
-    private void openTools() {
-        String[] items = {"📚  Base de mandos (miles de aparatos)", "🔵  Escáner Bluetooth / localizar",
-                "📡  Aparatos en tu wifi", "📶  Leer y grabar NFC"};
-        new AlertDialog.Builder(this, android.R.style.Theme_Material_Dialog_Alert)
-                .setTitle("Herramientas")
-                .setItems(items, (d, which) -> {
-                    Class<?> c = which == 0 ? IrdbActivity.class : which == 1 ? BtScanActivity.class
-                            : which == 2 ? NetScanActivity.class : NfcActivity.class;
-                    startActivity(new Intent(this, c));
-                })
-                .setNegativeButton("Cerrar", null)
-                .show();
-    }
-
     // ---------------- Actualizaciones ----------------
 
     private void checkUpdate(final boolean manual) {
@@ -225,10 +209,6 @@ public class MainActivity extends Activity {
         brandBtn.setPadding(px(16), px(10), px(16), px(10));
         brandBtn.setBackground(bg(BLUE, px(22)));
         brandBtn.setOnClickListener(v -> { if (mode == 0) chooseBrand(); else if (mode == 1) smartSetup(); else btSetup(); });
-        TextView tools = label("🧰", 22, TXT, false);
-        tools.setPadding(px(10), px(6), px(12), px(6));
-        tools.setOnClickListener(v -> openTools());
-        header.addView(tools);
         header.addView(brandBtn);
         root.addView(header);
         root.addView(gap(14));
