@@ -57,7 +57,7 @@ final class BtHid {
 
         CONSUMER.put("VOLUP", 0xE9); CONSUMER.put("VOLDOWN", 0xEA); CONSUMER.put("MUTE", 0xE2);
         CONSUMER.put("HOME", 0x223); CONSUMER.put("BACK", 0x224); CONSUMER.put("EXIT", 0x224);
-        CONSUMER.put("MENU", 0x40); CONSUMER.put("POWER", 0x30);
+        CONSUMER.put("MENU", 0x40); CONSUMER.put("POWER", 0x30); CONSUMER.put("POWEROFF", 0x30);
         CONSUMER.put("CHUP", 0x9C); CONSUMER.put("CHDOWN", 0x9D);
         CONSUMER.put("INPUT", 0x223);
     }

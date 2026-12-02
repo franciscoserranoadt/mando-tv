@@ -237,6 +237,7 @@ public class MainActivity extends Activity {
         // Fila superior
         root.addView(row(px(64),
                 key("Encender", "POWER", RED, false),
+                key("Apagar", "POWEROFF", 0xFF8E1B1B, false),
                 key("Fuente", "INPUT", BTN, false),
                 key("Silencio", "MUTE", BTN, false)));
         root.addView(row(px(56),

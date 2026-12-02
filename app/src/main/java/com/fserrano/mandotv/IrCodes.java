@@ -25,21 +25,21 @@ final class IrCodes {
 
     static {
         // Samsung (protocolo Samsung32, dirección 0x07)
-        put(SAMSUNG, "POWER", 2, "INPUT", 1, "MUTE", 15, "VOLUP", 7, "VOLDOWN", 11,
+        put(SAMSUNG, "POWEROFF", 152, "POWER", 2, "INPUT", 1, "MUTE", 15, "VOLUP", 7, "VOLDOWN", 11,
                 "CHUP", 18, "CHDOWN", 16, "UP", 96, "DOWN", 97, "LEFT", 101, "RIGHT", 98,
                 "OK", 104, "BACK", 88, "EXIT", 45, "HOME", 121, "MENU", 26,
                 "D1", 4, "D2", 5, "D3", 6, "D4", 8, "D5", 9, "D6", 10, "D7", 12, "D8", 13,
                 "D9", 14, "D0", 17);
 
         // LG (protocolo NEC, dirección 0x04)
-        put(LG, "POWER", 0x08, "INPUT", 0x0B, "MUTE", 0x09, "VOLUP", 0x02, "VOLDOWN", 0x03,
+        put(LG, "POWEROFF", 0xC5, "POWER", 0x08, "INPUT", 0x0B, "MUTE", 0x09, "VOLUP", 0x02, "VOLDOWN", 0x03,
                 "CHUP", 0x00, "CHDOWN", 0x01, "UP", 0x40, "DOWN", 0x41, "LEFT", 0x07, "RIGHT", 0x06,
                 "OK", 0x44, "BACK", 0x28, "EXIT", 0x5B, "HOME", 0x7C, "MENU", 0x43,
                 "D0", 0x10, "D1", 0x11, "D2", 0x12, "D3", 0x13, "D4", 0x14, "D5", 0x15,
                 "D6", 0x16, "D7", 0x17, "D8", 0x18, "D9", 0x19);
 
         // Sony (protocolo SIRC 12 bits, dirección 1)
-        put(SONY, "POWER", 21, "INPUT", 37, "MUTE", 20, "VOLUP", 18, "VOLDOWN", 19,
+        put(SONY, "POWEROFF", 47, "POWER", 21, "INPUT", 37, "MUTE", 20, "VOLUP", 18, "VOLDOWN", 19,
                 "CHUP", 16, "CHDOWN", 17, "UP", 116, "DOWN", 117, "LEFT", 52, "RIGHT", 51,
                 "OK", 101, "BACK", 35, "EXIT", 99, "HOME", 96, "MENU", 96,
                 "D1", 0, "D2", 1, "D3", 2, "D4", 3, "D5", 4, "D6", 5, "D7", 6, "D8", 7,

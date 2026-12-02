@@ -286,7 +286,7 @@ final class SmartTv {
 
     private static final Map<String, String> SAMSUNG = new HashMap<>();
     static {
-        String[] k = {"POWER", "KEY_POWER", "INPUT", "KEY_SOURCE", "MUTE", "KEY_MUTE", "VOLUP", "KEY_VOLUP",
+        String[] k = {"POWEROFF", "KEY_POWEROFF", "POWER", "KEY_POWER", "INPUT", "KEY_SOURCE", "MUTE", "KEY_MUTE", "VOLUP", "KEY_VOLUP",
                 "VOLDOWN", "KEY_VOLDOWN", "CHUP", "KEY_CHUP", "CHDOWN", "KEY_CHDOWN", "UP", "KEY_UP",
                 "DOWN", "KEY_DOWN", "LEFT", "KEY_LEFT", "RIGHT", "KEY_RIGHT", "OK", "KEY_ENTER",
                 "BACK", "KEY_RETURN", "EXIT", "KEY_EXIT", "HOME", "KEY_HOME", "MENU", "KEY_MENU"};
@@ -385,7 +385,7 @@ final class SmartTv {
 
     private synchronized void lg(String code) {
         if (lgRegistered && lgWs != null) {
-            if ("POWER".equals(code)) { lgRequest("ssap://system/turnOff", null); return; }
+            if ("POWER".equals(code) || "POWEROFF".equals(code)) { lgRequest("ssap://system/turnOff", null); return; }
             if ("INPUT".equals(code)) {
                 try { lgRequest("ssap://system.launcher/launch", new JSONObject().put("id", "com.webos.app.inputpicker")); }
                 catch (Exception ignored) { }

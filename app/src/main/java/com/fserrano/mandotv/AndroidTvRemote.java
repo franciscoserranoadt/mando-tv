@@ -84,7 +84,7 @@ final class AndroidTvRemote {
 
     private static final Map<String, Integer> KEYS = new HashMap<>();
     static {
-        Object[] k = {"POWER", 26, "INPUT", 178, "MUTE", 164, "VOLUP", 24, "VOLDOWN", 25, "CHUP", 166,
+        Object[] k = {"POWEROFF", 223, "POWER", 26, "INPUT", 178, "MUTE", 164, "VOLUP", 24, "VOLDOWN", 25, "CHUP", 166,
                 "CHDOWN", 167, "UP", 19, "DOWN", 20, "LEFT", 21, "RIGHT", 22, "OK", 23, "BACK", 4,
                 "EXIT", 4, "HOME", 3, "MENU", 82};
         for (int i = 0; i < k.length; i += 2) KEYS.put((String) k[i], (Integer) k[i + 1]);
